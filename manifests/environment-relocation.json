@@ -1,15 +1,16 @@
 [
   {
     "environment": "gvhmr",
-    "relocation_prefix": "/tmp/g1-handoff-relocation-check/gvhmr",
+    "relocation_prefix": "/tmp/g1-gvhmr-neutral-cwd-check",
     "result": {
       "torch": "2.14.0+cu130",
       "cuda_available": true,
       "source": [
-        "/home/wzq/GVHMR/hmr4d"
+        "/home/wzq/g1-motion-training/GVHMR/hmr4d"
       ]
     },
-    "validation": "Archive extraction, conda-unpack, local editable reinstall and imports only; no video processing, simulation or training."
+    "working_directory": "/tmp (neutral directory, outside both source repositories)",
+    "validation": "Archive extraction, conda-unpack, editable reinstall, PyTorch/PyTorch3D/Chumpy imports and CUDA availability; source resolved to the collaboration snapshot. No video processing, simulation or training."
   },
   {
     "environment": "gmr",

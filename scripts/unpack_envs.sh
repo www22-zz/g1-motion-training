@@ -4,6 +4,10 @@ set -euo pipefail
 source "$(dirname -- "${BASH_SOURCE[0]}")/env.sh"
 if [[ $# -ne 1 ]]; then echo 'Usage: bash scripts/unpack_envs.sh /path/to/environment/archives' >&2; exit 2; fi
 delivery="$1"
+if [[ "$GVHMR_ENV" == "$GMR_ENV" ]]; then
+  echo 'GVHMR_ENV and GMR_ENV must be different environment names.' >&2
+  exit 2
+fi
 for env_name in "$GVHMR_ENV" "$GMR_ENV"; do
   if [[ -e "$CONDA_BASE/envs/$env_name" || -L "$CONDA_BASE/envs/$env_name" ]]; then
     echo "Refusing to unpack over existing environment: $CONDA_BASE/envs/$env_name" >&2
@@ -18,7 +22,8 @@ source "$CONDA_BASE/etc/profile.d/conda.sh"
 install_environment() {
   local env_name="$1" archive="$2" repo="$3"
   local prefix="$CONDA_BASE/envs/$env_name"
-  mkdir -p "$prefix"
+  mkdir -p "$CONDA_BASE/envs"
+  mkdir "$prefix"
   tar -xzf "$delivery/$archive" -C "$prefix"
   conda activate "$env_name"
   python "$prefix/bin/conda-unpack"

@@ -45,6 +45,7 @@ git -C "$ISAACLAB_ROOT" rev-parse HEAD
 source "$HOME/g1-motion-training/scripts/env.sh"
 source "$CONDA_BASE/etc/profile.d/conda.sh"
 export DELIVERY_DIR="$HOME/g1-delivery/environments"
+python3 "$G1_CODE_ROOT/scripts/check_delivery.py" "$HOME/g1-delivery" --group environment
 
 bash "$G1_CODE_ROOT/scripts/unpack_envs.sh" "$DELIVERY_DIR"
 
@@ -59,7 +60,7 @@ conda deactivate
 
 脚本会先检查两个目标环境均不存在，再依次解包、激活、`conda-unpack`、重新安装对应修改版包、退出环境。任一阶段失败立即退出，已有环境不会被覆盖。
 
-运行时如果发现目标目录已经存在，应停下改名，不要继续运行该段的 tar 命令。`conda-unpack` 完成后不要再移动环境目录；如需换盘，应重新从压缩包解包到新位置。
+若目标目录已存在，安装脚本会拒绝操作；修改为新环境名后再运行。`conda-unpack` 完成后不要再移动环境目录；如需换盘，应重新从压缩包解包到新位置。
 
 原环境中的 editable 源码指针没有随包作为有效安装保留，以上两个 `pip install -e` 是必要步骤。源码始终来自团队仓库。
 
@@ -83,12 +84,15 @@ source "$HOME/g1-motion-training/scripts/env.sh"
 
 预训练权重包和人体模型单独交接，获取要求仍按各原始来源执行。清单：`manifests/resource-files.json`。
 
-`gvhmr-pretrained.tar.gz` 解包到仓库根目录，内容会落在 `GVHMR/inputs/checkpoints/`：
+`gvhmr-pretrained.tar.gz` 包含主线所需的 GVHMR、HMR2、body17 ViTPose、YOLO 四个预训练文件，解包到仓库根目录后落在 `GVHMR/inputs/checkpoints/`。先校验收到的文件，再解包：
 
 ```bash
 cd "$HOME/g1-motion-training"
-tar -xzf /实际交接路径/gvhmr-pretrained.tar.gz
+python3 scripts/check_delivery.py "$HOME/g1-delivery" --group pretrained
+tar -xzf "$HOME/g1-delivery/pretrained/gvhmr-pretrained.tar.gz"
 ```
+
+可选 `contact/contact_pose` 的 wholebody 权重未放进主线压缩包。由负责人另行提供原文件，或按 [GVHMR 地面修正文档](../../GVHMR/docs/GROUND_REFINEMENT.md) 给出的来源和 SHA256 获取，放到 `GVHMR/inputs/checkpoints/vitpose/vitpose-h-wholebody.pth`。可选 DPVO 同理需要自己的代码/权重；移动镜头默认非DPVO估计不要求它。
 
 人体模型不上传 GitHub，原作者不自动再分发。队友按 [GVHMR 上游安装说明](../../GVHMR/docs/INSTALL.md) 的原始来源获取所需文件，放置为：
 

@@ -1,0 +1,56 @@
+{
+  "static_validation": {
+    "python_files": 392,
+    "shell_blocks": 36,
+    "local_links": 21,
+    "json_files": 42
+  },
+  "frozen_core_files_verified": [
+    "scripts/train_delayed_contact_future.py",
+    "scripts/future_reference_workflow.py",
+    "scripts/root_future_workflow.py",
+    "scripts/contact_future_workflow.py",
+    "scripts/control_delay_workflow.py",
+    "scripts/contact_workflow.py",
+    "source/whole_body_tracking/whole_body_tracking/utils/future_reference.py",
+    "source/whole_body_tracking/whole_body_tracking/utils/control_delay.py",
+    "source/whole_body_tracking/whole_body_tracking/utils/adaptive_tolerance.py"
+  ],
+  "team_recipe_dry_run": "Passed; no simulator/training started.",
+  "existing_environment_overwrite_guard": "Passed; existing sentinel preserved; no extraction attempted.",
+  "unit_tests": {
+    "future_joint_reference": {
+      "tests": 11,
+      "result": "passed"
+    },
+    "control_delay": {
+      "tests": 5,
+      "result": "passed"
+    },
+    "future_root_reference_off": {
+      "tests": 10,
+      "skipped": 0,
+      "result": "passed"
+    },
+    "future_contact_reference_off": {
+      "tests": 11,
+      "skipped": 1,
+      "result": "passed"
+    }
+  },
+  "resources": {
+    "author_host_files_sha256_verified": 150,
+    "required_missing": 0
+  },
+  "environment_archives": "Both archives were extracted to a new prefix, relocated, reconnected to the collaboration source and import-checked; see environment-relocation.json.",
+  "pretrained_archive": "All four mainline members were read and SHA256-verified against resource-files.json.",
+  "not_executed": [
+    "Video inference",
+    "Reference conversion on new videos",
+    "Isaac simulation",
+    "PPO training",
+    "Teammate-machine verification"
+  ],
+  "out_of_scope_test_selection": "Standalone queue/scheduler test modules omitted with their excluded tools; one mixed future-contact scheduler case explicitly skipped.",
+  "new_team_files_whitespace_check": "Passed. Imported upstream files and compatibility patch context preserve original bytes."
+}

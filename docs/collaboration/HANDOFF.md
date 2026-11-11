@@ -35,7 +35,7 @@ cp config/local.env.example config/local.env
 | 环境 | 解释器/框架 | 已安装的关键版本 |
 |---|---|---|
 | GVHMR Conda `gvhmr` | Python 3.10.21 | torch `2.14.0+cu130`、torchvision `0.29.0+cu130`、numpy `1.26.4`、PyTorch3D `0.7.8`、Lightning `2.3.0`、timm `0.9.12` |
-| GMR Conda `gmr` | Python 3.10.22 | torch `2.14.1`、numpy `2.2.6`、MuJoCo `3.14.0`、mink `1.3.0`、qpsolvers `4.13.0`、daqp `0.10.3` |
+| GMR Conda `gmr` | Python 3.10.22 | torch `2.14.1+cu130`（运行时）、numpy `2.2.6`、MuJoCo `3.14.0`、mink `1.3.0`、qpsolvers `4.13.0`、daqp `0.10.3` |
 | Isaac Sim bundled Python | Python 3.12.13 | torch `2.11.0+cu128`、rsl-rl-lib `5.4.1`、wandb `0.30.0` |
 
 本机 GPU：RTX 5060 Laptop，约 8GB 显存；驱动 `595.99.02`。这描述原机器，不表示队友应盲目安装同一驱动或并行环境数。
@@ -88,16 +88,16 @@ conda deactivate
 
 ```bash
 conda activate "$GVHMR_ENV"
-python -m pip install --no-deps -e "$GVHMR_REPO"
+python -m pip install --no-deps --no-build-isolation -e "$GVHMR_REPO"
 python -c 'import hmr4d; print(list(hmr4d.__path__))'
 conda deactivate
 
 conda activate "$GMR_ENV"
-python -m pip install --no-deps -e "$GMR_REPO"
+python -m pip install --no-deps --no-build-isolation -e "$GMR_REPO"
 python -c 'import general_motion_retargeting as m; print(m.__file__)'
 conda deactivate
 
-"$ISAAC_PYTHON" -m pip install --no-deps -e "$BM_REPO/source/whole_body_tracking"
+"$ISAAC_PYTHON" -m pip install --no-deps --no-build-isolation -e "$BM_REPO/source/whole_body_tracking"
 ```
 
 这些指令只接入源码，不会补齐依赖。缺包/ABI 不匹配时根据环境对比解决，不能用 `--no-deps` 当作完整安装方案。Isaac Lab 必须事先正确接入 bundled Python，并使用选定的源码 commit。
@@ -310,6 +310,18 @@ HEADLESS=1 "$ISAAC_PYTHON" "$BM_REPO/scripts/train_delayed_contact_future.py" \
 `--iterations 2500` 表示续训至总共2500轮，不是再加2500轮。省略 `--log_dir` 会沿用 checkpoint 目录。正常中断应给保存退出留时间，勿直接强杀；从 `last.pt` 恢复最近已保存状态。
 
 改变目标/观测、延迟开关、数据或实现身份通常需要新 run；现有签名检查会拒绝不兼容的精确续训。不要为了绕过错误删除 signature 或随意改冻结的训练入口。
+
+### TensorBoard 查看训练曲线
+
+在退出 Conda 的终端中运行以下命令，不启动仿真或训练：
+
+```bash
+source "$HOME/g1-motion-training/scripts/env.sh"
+"$ISAAC_PYTHON" -m tensorboard.main \
+  --logdir "$MOTION_MODELS_ROOT/experts" --host 127.0.0.1 --port 6006
+```
+
+在同一机器浏览器打开 `http://127.0.0.1:6006`。SSH 操作时可将服务器6006端口转发到本地，再在本地打开同一地址。曲线用于观察训练过程，最终动作质量按双方既定标准验收。
 
 ## 8. 评估、播放与 MuJoCo 导出
 

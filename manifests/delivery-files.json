@@ -1,0 +1,32 @@
+{
+  "files": [
+    {
+      "path": "environments/gvhmr-linux-x86_64.tar.gz",
+      "bytes": 6523453409,
+      "sha256": "31bfd1b655eded3abfacf47bb22c3de9e2095ac3ac4558e8c898b66d832bed3b",
+      "group": "environment"
+    },
+    {
+      "path": "environments/gmr-linux-x86_64.tar.gz",
+      "bytes": 3461801718,
+      "sha256": "3eae2fd6b7031f7783d915ef939c7267e63b5ed584c8c6c22c2df5ded86ad75c",
+      "group": "environment"
+    },
+    {
+      "path": "pretrained/gvhmr-pretrained.tar.gz",
+      "bytes": 5181663263,
+      "sha256": "86a6666c6c0057f6d94921a52e49ae29904545d51fcb44def41819592147b4c7",
+      "group": "pretrained"
+    }
+  ],
+  "shared_download_location": null,
+  "delivery": "Transfer these files outside GitHub, preserving the environments/ and pretrained/ directories.",
+  "pretrained_contents_verified": [
+    "GVHMR/inputs/checkpoints/gvhmr/gvhmr_siga24_release.ckpt",
+    "GVHMR/inputs/checkpoints/hmr2/epoch=10-step=25000.ckpt",
+    "GVHMR/inputs/checkpoints/vitpose/vitpose-h-multi-coco.pth",
+    "GVHMR/inputs/checkpoints/yolo/yolov8x.pt"
+  ],
+  "optional_weights": "Wholebody and DPVO weights are not bundled; see INSTALL_TEAM.md for explicit provisioning.",
+  "body_models": "Not bundled. Obtain from their original sources and check resource-files.json."
+}

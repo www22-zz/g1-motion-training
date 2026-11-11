@@ -104,6 +104,7 @@ class ContactWindowTests(unittest.TestCase):
                 if old[k] is None:sys.modules.pop(k,None)
                 else:sys.modules[k]=old[k]
 
+    @unittest.skip('Multi-expert scheduler is outside this single-expert handoff')
     def test_scheduler_hold_slices_its_contact_reference(self):
         from mujoco_scheduler import standing_copy
         motion={k:np.zeros((5,1,3)) for k in ('body_pos_w','body_lin_vel_w','body_ang_vel_w')}

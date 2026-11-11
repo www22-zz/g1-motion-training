@@ -1,0 +1,27 @@
+# Machine-specific configuration, credentials, caches and generated artifacts.
+config/local.env
+.env
+.env.*
+!.env.example
+**/__pycache__/
+**/*.pyc
+**/.pytest_cache/
+**/*.egg-info/
+**/.obsidian/
+**/.vscode/
+**/MUJOCO_LOG.TXT
+**/work/
+**/outputs/
+**/output/
+**/logs/
+**/wandb/
+motion_data/
+motion_models/
+resources/
+environment_archives/
+*.tar.gz
+*.tar.zst
+*.bundle
+GVHMR/inputs/
+GMR/assets/body_models/
+# Do not blanket-ignore .pt/.pth: small body-model maps belong to the source tree.

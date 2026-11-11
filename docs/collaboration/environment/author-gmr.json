@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "label": "author-gmr",
+  "collected_at_utc": "2026-11-11T11:34:55.711837+00:00",
+  "python": {
+    "version": "3.10.22",
+    "executable": "/home/wzq/miniconda3/envs/gmr/bin/python"
+  },
+  "platform": {
+    "system": "Linux",
+    "release": "6.8.0-147-generic",
+    "machine": "x86_64"
+  },
+  "packages": {
+    "absl-py": "2.5.0",
+    "async-timeout": "5.0.1",
+    "cmeel": "0.61.0",
+    "cuda-bindings": "13.4.3",
+    "cuda-pathfinder": "1.8.3",
+    "cuda-toolkit": "13.0.3.0",
+    "daqp": "0.10.3",
+    "etils": "1.13.0",
+    "filelock": "4.0.9",
+    "fsspec": "2026.9.0",
+    "general_motion_retargeting": "0.2.0",
+    "glfw": "2.10.2",
+    "hiredis": "3.4.2",
+    "ImageIO": "2.38.0",
+    "imageio-ffmpeg": "0.6.0",
+    "importlib_resources": "7.1.0",
+    "Jinja2": "3.1.6",
+    "loop-rate-limiters": "1.2.0",
+    "markdown-it-py": "4.2.0",
+    "MarkupSafe": "3.0.4",
+    "mdurl": "0.1.2",
+    "mink": "1.3.0",
+    "mpmath": "1.3.0",
+    "mujoco": "3.14.0",
+    "natsort": "8.4.0",
+    "networkx": "3.4.2",
+    "numpy": "2.2.6",
+    "nvidia-cublas": "13.1.1.3",
+    "nvidia-cuda-cupti": "13.0.85",
+    "nvidia-cuda-nvrtc": "13.0.88",
+    "nvidia-cuda-runtime": "13.0.96",
+    "nvidia-cudnn-cu13": "9.24.0.43",
+    "nvidia-cufft": "12.0.0.61",
+    "nvidia-cufile": "1.15.1.6",
+    "nvidia-curand": "10.4.0.35",
+    "nvidia-cusolver": "12.0.4.66",
+    "nvidia-cusparse": "12.6.3.3",
+    "nvidia-cusparselt-cu13": "0.8.1",
+    "nvidia-nccl-cu13": "2.30.7",
+    "nvidia-nvjitlink": "13.4.92",
+    "nvidia-nvshmem-cu13": "3.4.5",
+    "nvidia-nvtx": "13.0.85",
+    "opencv-python": "5.0.0.93",
+    "packaging": "26.3",
+    "pillow": "12.3.0",
+    "pip": "26.2.1",
+    "protobuf": "7.36.2",
+    "proxsuite": "0.7.3",
+    "psutil": "7.2.2",
+    "Pygments": "2.21.0",
+    "PyOpenGL": "3.1.10",
+    "qpsolvers": "4.13.0",
+    "redis": "8.1.0",
+    "rich": "15.0.0",
+    "scipy": "1.15.3",
+    "setuptools": "83.0.0",
+    "smplx": "0.1.28",
+    "sympy": "1.14.0",
+    "tomli": "2.4.1",
+    "torch": "2.14.1",
+    "tqdm": "4.70.1",
+    "triton": "3.8.0",
+    "typing_extensions": "4.16.0",
+    "websockets": "16.1.1",
+    "wheel": "0.47.0",
+    "zipp": "4.1.0"
+  },
+  "gpu": {
+    "returncode": 0,
+    "stdout": "NVIDIA GeForce RTX 5060 Laptop GPU, 8151 MiB, 595.99.02"
+  },
+  "nvcc": {
+    "returncode": 0,
+    "stdout": "nvcc: NVIDIA (R) Cuda compiler driver\nCopyright (c) 2005-2025 NVIDIA Corporation\nBuilt on Fri_Feb_21_20:23:50_PST_2025\nCuda compilation tools, release 12.8, V12.8.93\nBuild cuda_12.8.r12.8/compiler.35583870_0"
+  },
+  "storage_roots": {
+    "MOTION_DATA_ROOT": null,
+    "MOTION_MODELS_ROOT": null
+  },
+  "repositories": {
+    "GMR": {
+      "path": "/home/wzq/GMR",
+      "head": {
+        "returncode": 0,
+        "stdout": "bb1bbe40774794fceb2a7c579a3464a28e68c844"
+      },
+      "branch": {
+        "returncode": 0,
+        "stdout": "master"
+      },
+      "status": {
+        "returncode": 0,
+        "stdout": "M README.md\n M general_motion_retargeting/motion_retarget.py\n M general_motion_retargeting/utils/smpl.py\n M scripts/batch_gmr_pkl_to_csv.py\n M scripts/gvhmr_to_robot.py\n?? AGENTS.md\n?? general_motion_retargeting/utils/auto_grounding.py\n?? general_motion_retargeting/utils/foot_grounding.py\n?? general_motion_retargeting/utils/motion_storage.py\n?? general_motion_retargeting/utils/standing_transitions.py\n?? general_motion_retargeting/utils/transition_drift.py\n?? outputs/\n?? scripts/add_standing_transitions.md\n?? scripts/add_standing_transitions.py\n?? scripts/ground_feet.md\n?? scripts/ground_feet.py\n?? scripts/reduce_transition_drift.md\n?? scripts/reduce_transition_drift.py\n?? scripts/render_abc_reference.py\n?? scripts/render_support_comparison.py\n?? scripts/render_video_reference.py\n?? scripts/repair_support_feet.md\n?? scripts/repair_support_feet.py\n?? scripts/repair_video_jump_height.md\n?? scripts/repair_video_jump_height.py\n?? tests/\n?? work/"
+      }
+    }
+  },
+  "validation": "Metadata only; no package imports, GPU compute, conversion or training."
+}

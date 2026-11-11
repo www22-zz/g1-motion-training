@@ -1,0 +1,87 @@
+diff --git a/pytorch3d/csrc/ext.cpp b/pytorch3d/csrc/ext.cpp
+index 49ec02c..a7819f2 100644
+--- a/pytorch3d/csrc/ext.cpp
++++ b/pytorch3d/csrc/ext.cpp
+@@ -7,15 +7,8 @@
+  */
+ 
+ // clang-format off
+-#if !defined(USE_ROCM)
+-#include "./pulsar/global.h" // Include before <torch/extension.h>.
+-#endif
+ #include <torch/extension.h>
+ // clang-format on
+-#if !defined(USE_ROCM)
+-#include "./pulsar/pytorch/renderer.h"
+-#include "./pulsar/pytorch/tensor_util.h"
+-#endif
+ #include "ball_query/ball_query.h"
+ #include "blending/sigmoid_alpha_blend.h"
+ #include "compositing/alpha_composite.h"
+@@ -104,7 +97,7 @@ PYBIND11_MODULE(TORCH_EXTENSION_NAME, m) {
+ 
+   // Pulsar.
+   // Pulsar not enabled on AMD.
+-#if !defined(USE_ROCM)
++#if 0 // Pulsar disabled: unused by GVHMR, and fails to link with nvcc 13
+ #ifdef PULSAR_LOGGING_ENABLED
+   c10::ShowLogInfoToStderr();
+ #endif
+diff --git a/pytorch3d/renderer/__init__.py b/pytorch3d/renderer/__init__.py
+index e19e3ee..cd9e912 100644
+--- a/pytorch3d/renderer/__init__.py
++++ b/pytorch3d/renderer/__init__.py
+@@ -79,8 +79,8 @@ from .points import (
+     rasterize_points,
+ )
+ 
+-# Pulsar is not enabled on amd.
+-if not torch.version.hip:
++# Pulsar disabled: its _C bindings are not built (unused by GVHMR, fails to link with nvcc 13)
++if False:
+     from .points import PulsarPointsRenderer
+ 
+ from .splatter_blend import SplatterBlender
+diff --git a/pytorch3d/renderer/points/__init__.py b/pytorch3d/renderer/points/__init__.py
+index 2185f8f..a6d0b4a 100644
+--- a/pytorch3d/renderer/points/__init__.py
++++ b/pytorch3d/renderer/points/__init__.py
+@@ -10,8 +10,8 @@ import torch
+ 
+ from .compositor import AlphaCompositor, NormWeightedCompositor
+ 
+-# Pulsar not enabled on amd.
+-if not torch.version.hip:
++# Pulsar disabled: its _C bindings are not built (unused by GVHMR, fails to link with nvcc 13)
++if False:
+     from .pulsar.unified import PulsarPointsRenderer
+ 
+ from .rasterize_points import rasterize_points
+diff --git a/setup.py b/setup.py
+index eddbddb..56e8a9c 100755
+--- a/setup.py
++++ b/setup.py
+@@ -47,9 +47,13 @@ def get_extensions():
+     extensions_dir = os.path.join(this_dir, "pytorch3d", "csrc")
+     sources = glob.glob(os.path.join(extensions_dir, "**", "*.cpp"), recursive=True)
+     source_cuda = glob.glob(os.path.join(extensions_dir, "**", "*.cu"), recursive=True)
++    # PULSAR (points renderer) is not used by GVHMR and its template symbols fail
++    # to link with nvcc 13. Exclude it from the build.
++    sources = [s for s in sources if "pulsar" not in s.replace("\\", "/")]
++    source_cuda = [s for s in source_cuda if "pulsar" not in s.replace("\\", "/")]
+     extension = CppExtension
+ 
+-    extra_compile_args = {"cxx": ["-std=c++17"]}
++    extra_compile_args = {"cxx": ["-std=c++20"]}
+     define_macros = []
+     include_dirs = [extensions_dir]
+ 
+@@ -74,7 +78,7 @@ def get_extensions():
+             "-D__CUDA_NO_HALF2_OPERATORS__",
+         ]
+         if os.name != "nt":
+-            nvcc_args.append("-std=c++17")
++            nvcc_args.append("-std=c++20")
+         if cub_home is None:
+             prefix = os.environ.get("CONDA_PREFIX", None)
+             if prefix is not None and os.path.isdir(prefix + "/include/cub"):

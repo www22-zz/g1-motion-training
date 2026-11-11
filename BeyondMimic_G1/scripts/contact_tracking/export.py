@@ -1,0 +1,154 @@
+"""Export this project's local checkpoint and resolved Isaac control settings.
+
+Run with the Isaac Sim Python interpreter. The resulting bundle is for the
+standalone play_mujoco.py, and does not change the training checkpoint.
+"""
+import argparse
+import copy
+import hashlib
+import importlib.metadata
+from pathlib import Path
+import sys
+
+sys.dont_write_bytecode = True
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / 'scripts'))
+sys.path.insert(0, str(ROOT / 'source/whole_body_tracking'))
+from isaaclab.app import AppLauncher
+
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--checkpoint', type=Path, required=True)
+parser.add_argument('--motion_file', type=Path, required=True)
+parser.add_argument('--output', type=Path)
+AppLauncher.add_app_launcher_args(parser)
+args = parser.parse_args()
+app = AppLauncher(args).app
+env = None
+exit_code = 1
+try:
+    import numpy as np
+    import torch
+    from isaaclab.envs import ManagerBasedRLEnv
+    from isaaclab_rl.rsl_rl import RslRlVecEnvWrapper, handle_deprecated_rsl_rl_cfg
+    from rsl_rl.runners import OnPolicyRunner
+    from whole_body_tracking.tasks.tracking.config.g1.flat_env_cfg import G1FlatEnvCfg
+    from whole_body_tracking.tasks.tracking.config.g1.agents.rsl_rl_ppo_cfg import G1FlatPPORunnerCfg
+    from whole_body_tracking.utils.checkpoint_runner import atomic_torch_save, reset_motion_env
+    from play_mujoco import PortableActor
+
+    data = torch.load(args.checkpoint, map_location='cpu', weights_only=False)
+    info = data['infos']
+    signature = info['signature']
+    if info.get('checkpoint_version') != 1 or signature['task'] not in ('G1FlatEnvCfg', 'G1ContactTrackingV1', 'G1ContactTrackingV2'):
+        raise ValueError('Only compatible local G1 tracking/contact checkpoints are supported.')
+    if hashlib.sha256(args.motion_file.read_bytes()).hexdigest() != signature['motion_sha256']:
+        raise ValueError('The motion does not match the checkpoint.')
+    output = args.output or args.checkpoint.parent / 'mujoco' / 'contact_comparison_v001.pt'
+    if output.exists():
+        raise ValueError('Export already exists; use a new output name')
+    checkpoint_hash = hashlib.sha256(args.checkpoint.read_bytes()).hexdigest()
+    cfg = G1FlatEnvCfg()
+    cfg.seed = signature['seed']
+    cfg.scene.num_envs = 1
+    cfg.sim.device = args.device
+    cfg.commands.motion.motion_file = str(args.motion_file.resolve())
+    cfg.commands.motion.debug_vis = cfg.scene.contact_forces.debug_vis = False
+    cfg.scene.terrain.visual_material = None
+    cfg.observations.policy.enable_corruption = False
+    # Export nominal control parameters, not a startup sample of joint bias.
+    cfg.events.add_joint_default_pos = None
+    cfg.events.push_robot = None
+    env = ManagerBasedRLEnv(cfg=cfg)
+    wrapped = RslRlVecEnvWrapper(env)
+    robot = env.scene['robot']
+    motion = env.command_manager.get_term('motion')
+    agent = G1FlatPPORunnerCfg()
+    agent.device = args.device
+    agent = handle_deprecated_rsl_rl_cfg(agent, importlib.metadata.version('rsl-rl-lib'))
+    runner_cfg = agent.to_dict()
+    for key in ('actor', 'critic', 'algorithm'):
+        runner_cfg[key] = copy.deepcopy(signature[key])
+    runner = OnPolicyRunner(wrapped, runner_cfg, log_dir=None, device=args.device)
+    runner.alg.load(data, {'actor': True, 'critic': True}, strict=True)
+    runner.alg.eval_mode()
+    actor = PortableActor(data['actor_state_dict'], signature['actor'])
+
+    def values(value):
+        if hasattr(value, 'torch'):
+            value = value.torch
+        return value.detach().cpu().tolist()
+
+    action = env.action_manager.get_term('joint_pos')
+    from types import SimpleNamespace
+    from smoke import geometry_audit
+    from whole_body_tracking.utils.contact_labels import foot_cylinders
+    collision_audit = geometry_audit(env, SimpleNamespace(cylinders=torch.tensor(foot_cylinders(cfg.scene.robot.spawn.asset_path))))
+    metadata = {
+        'format_version': 1, 'collision_shape': 'cylinder',
+        'collision_audit': collision_audit, 'training_task': signature['task'],
+        'contact_labels_sha256': signature.get('contact_labels_sha256'),
+        'urdf_sha256': hashlib.sha256(Path(cfg.scene.robot.spawn.asset_path).read_bytes()).hexdigest(), 'checkpoint': str(args.checkpoint.resolve()),
+        'checkpoint_sha256': hashlib.sha256(args.checkpoint.read_bytes()).hexdigest(),
+        'completed_iterations': info['completed_iterations'],
+        'motion_file': str(args.motion_file.resolve()), 'motion_sha256': signature['motion_sha256'],
+        'urdf': cfg.scene.robot.spawn.asset_path, 'physics_dt': cfg.sim.dt,
+        'control_dt': env.step_dt, 'joint_names': robot.joint_names,
+        'body_names': motion.cfg.body_names, 'anchor_body_name': motion.cfg.anchor_body_name,
+        'default_joint_pos': values(robot.data.default_joint_pos[0]),
+        'stiffness': values(robot.data.joint_stiffness[0]),
+        'damping': values(robot.data.joint_damping[0]),
+        'armature': values(robot.data.joint_armature[0]),
+        'effort_limit': values(robot.data.joint_effort_limits[0]),
+        'action_scale': values(action._scale[0]),
+        'clip_actions': agent.clip_actions,
+        'observation_names': env.observation_manager.active_terms['policy'],
+        'actor_config': signature['actor'],
+        'termination': {
+            'anchor_height': cfg.terminations.anchor_pos.params['threshold'],
+            'anchor_gravity_z': cfg.terminations.anchor_ori.params['threshold'],
+            'end_effector_height': cfg.terminations.ee_body_pos.params['threshold'],
+            'end_effector_names': cfg.terminations.ee_body_pos.params['body_names'],
+        },
+    }
+    expected = ['command', 'motion_anchor_pos_b', 'motion_anchor_ori_b', 'base_lin_vel',
+                'base_ang_vel', 'joint_pos', 'joint_vel', 'actions']
+    if list(metadata['observation_names']) != expected:
+        raise ValueError('Unsupported observation layout.')
+    probes = []
+    for frame in np.linspace(0, motion.motion.time_step_total - 2, 5, dtype=int):
+        motion.set_evaluation_starts(torch.tensor([int(frame)], device=env.device))
+        with torch.inference_mode():
+            obs = reset_motion_env(wrapped)
+        # Include both reference resets and states after a real control step.
+        # The latter exercise non-identity anchor rotations and previous actions.
+        for _ in range(2):
+            policy_obs = obs['policy'].detach().cpu().clone()
+            with torch.inference_mode():
+                expected_action = runner.get_inference_policy(device=args.device)(obs).cpu()
+                actual = actor(policy_obs)
+            if not torch.allclose(expected_action, actual, atol=1e-5, rtol=1e-5):
+                raise ValueError('Portable actor differs from the training actor.')
+            probes.append({
+                'frame': int(motion.time_steps[0]), 'obs': policy_obs,
+                'action': expected_action.clone(),
+                'previous_action': env.action_manager.action[0].detach().cpu().clone(),
+                'root_pose': robot.data.root_pose_w.torch[0].detach().cpu().clone(),
+                'root_com_velocity': robot.data.root_vel_w.torch[0].detach().cpu().clone(),
+                'joint_pos': robot.data.joint_pos.torch[0].detach().cpu().clone(),
+                'joint_vel': robot.data.joint_vel.torch[0].detach().cpu().clone(),
+            })
+            with torch.inference_mode():
+                obs, _, _, _ = wrapped.step(expected_action.to(args.device))
+    bundle = {'metadata': metadata, 'actor_state_dict': data['actor_state_dict'], 'probes': probes}
+    if hashlib.sha256(args.checkpoint.read_bytes()).hexdigest() != checkpoint_hash:
+        raise RuntimeError('Checkpoint changed during export')
+    atomic_torch_save(bundle, output.resolve())
+    print(f'MUJOCO_BUNDLE_SAVED {output.resolve()} probes={len(probes)} actor_parity=PASS', flush=True)
+    exit_code = 0
+except BaseException:
+    import traceback
+    traceback.print_exc()
+finally:
+    if env is not None:
+        env.close()
+    app.close(exit_code=exit_code)

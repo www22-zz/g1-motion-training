@@ -1,0 +1,1055 @@
+{
+  "files": [
+    {
+      "path": "GVHMR/inputs/checkpoints/body_models/smpl/SMPL_NEUTRAL.pkl",
+      "bytes": 247186228,
+      "sha256": "4924f235e63f7c5d5b690acedf736419c2edb846a2d69fc0956169615fa75688",
+      "required": true,
+      "group": "body_model"
+    },
+    {
+      "path": "GVHMR/inputs/checkpoints/body_models/smplx/SMPLX_NEUTRAL.npz",
+      "bytes": 108752058,
+      "sha256": "376021446ddc86e99acacd795182bbef903e61d33b76b9d8b359c2b0865bd992",
+      "required": true,
+      "group": "body_model"
+    },
+    {
+      "path": "GVHMR/inputs/checkpoints/dpvo/dpvo.pth",
+      "bytes": 14167743,
+      "sha256": "30d02dc2b88a321cf99aad8e4ea1152a44d791b5b65bf95ad036922819c0ff12",
+      "required": false,
+      "group": "pretrained"
+    },
+    {
+      "path": "GVHMR/inputs/checkpoints/gvhmr/gvhmr_siga24_release.ckpt",
+      "bytes": 163508011,
+      "sha256": "4fae7da2de388d5da3514cb27a2d003f364dacb280e9cf88972b710e589c6b91",
+      "required": true,
+      "group": "pretrained"
+    },
+    {
+      "path": "GVHMR/inputs/checkpoints/hmr2/epoch=10-step=25000.ckpt",
+      "bytes": 2709494041,
+      "sha256": "2dcf79638109781d1ae5f5c44fee5f55bc83291c210653feead9b7f04fa6f20e",
+      "required": true,
+      "group": "pretrained"
+    },
+    {
+      "path": "GVHMR/inputs/checkpoints/vitpose/vitpose-h-multi-coco.pth",
+      "bytes": 2549075546,
+      "sha256": "50e33f4077ef2a6bcfd7110c58742b24c5859b7798fb0eedd6d2215e0a8980bc",
+      "required": true,
+      "group": "pretrained"
+    },
+    {
+      "path": "GVHMR/inputs/checkpoints/vitpose/vitpose-h-wholebody.pth",
+      "bytes": 2549087447,
+      "sha256": "dbed01fd5bb221610bf26434ec63426025f76eaca46f6177db71c9771a43316c",
+      "required": false,
+      "group": "pretrained"
+    },
+    {
+      "path": "GVHMR/inputs/checkpoints/yolo/yolov8x.pt",
+      "bytes": 136867539,
+      "sha256": "c4d5a3f000d771762f03fc8b57ebd0aae324aeaefdd6e68492a9c4470f2d1e8b",
+      "required": true,
+      "group": "pretrained"
+    },
+    {
+      "path": "GMR/assets/body_models/smplx/SMPLX_FEMALE.npz",
+      "bytes": 108794146,
+      "sha256": "b2a3686c9d6d218ff6822fba411c607a3c8125a70af340f384ce68bebecabe0e",
+      "required": false,
+      "group": "body_model"
+    },
+    {
+      "path": "GMR/assets/body_models/smplx/SMPLX_MALE.npz",
+      "bytes": 108753445,
+      "sha256": "ab318e3f37d2bfaae26abf4e6fab445c2a610e1d63714794d60379cc263bc2a5",
+      "required": false,
+      "group": "body_model"
+    },
+    {
+      "path": "GMR/assets/body_models/smplx/SMPLX_NEUTRAL.npz",
+      "bytes": 108752058,
+      "sha256": "376021446ddc86e99acacd795182bbef903e61d33b76b9d8b359c2b0865bd992",
+      "required": true,
+      "group": "body_model"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/LICENSE",
+      "bytes": 1558,
+      "sha256": "84aac59fd3246e3ddc49d1387644e8fcf43b0def4f0b9fe687f372e90446df2d",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/README.md",
+      "bytes": 2034,
+      "sha256": "881f2db615b183cd4c4c99ab4f7062ba5ca29d73a8a99266a1ac04ff9b0b27c0",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/g1_custom_collision_29dof.urdf",
+      "bytes": 38333,
+      "sha256": "e2be8e6323c9af9b1e139f1ba6cfd405b0fa1f144e4fd137ef6c24680c114b2e",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/g1_mocap_29dof.xml",
+      "bytes": 27122,
+      "sha256": "85a25128d42ad3cc8dd071c089806a2773a59ee0689edcc646aeb0201ae8f4c8",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/g1_mocap_29dof_with_hands.xml",
+      "bytes": 38081,
+      "sha256": "167280f50c138ac548c03c85f609ddd96e0d994e9f288d6baa42b67617524ec5",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/head_link.STL",
+      "bytes": 932784,
+      "sha256": "005fb67fbd3eff94aa8bf4a6e83238174e9f91b6721f7111594322f223724411",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/left_ankle_pitch_link.STL",
+      "bytes": 71184,
+      "sha256": "d49e3abc6f5b12e532062cd575b87b5ef40cd2a3fc18f54a1ca5bba4f773d51d",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/left_ankle_roll_link.STL",
+      "bytes": 653384,
+      "sha256": "c4092af943141d4d9f74232f3cfa345afc6565f46a077793b8ae0e68b39dc33f",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/left_elbow_link.STL",
+      "bytes": 88784,
+      "sha256": "fa752198accd104d5c4c3a01382e45165b944fbbc5acce085059223324e5bed3",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/left_hand_index_0_link.STL",
+      "bytes": 475984,
+      "sha256": "6b35f2f77211d5a366f0b9a4e47c4ee35e536731266f1a34e9efa12db579b892",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/left_hand_index_1_link.STL",
+      "bytes": 1521784,
+      "sha256": "9e315ebc8a7a0cb98e033985b586b20d81cf8aa761181ae61ce56fcb14077a06",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/left_hand_middle_0_link.STL",
+      "bytes": 475984,
+      "sha256": "6b35f2f77211d5a366f0b9a4e47c4ee35e536731266f1a34e9efa12db579b892",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/left_hand_middle_1_link.STL",
+      "bytes": 1521784,
+      "sha256": "9e315ebc8a7a0cb98e033985b586b20d81cf8aa761181ae61ce56fcb14077a06",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/left_hand_palm_link.STL",
+      "bytes": 2140184,
+      "sha256": "23a486b75bd78a9bf03cec25d84d87f97f3dae038cf21a743b6d469b337e4004",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/left_hand_thumb_0_link.STL",
+      "bytes": 8884,
+      "sha256": "a90c721661c0622685488a3c74d1e122c7da89242d3a1daef75edb83422d05e0",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/left_hand_thumb_1_link.STL",
+      "bytes": 475984,
+      "sha256": "445c54a45bc13ce36001556f66bc0f49c83cb40321205ae4d676bb2874325684",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/left_hand_thumb_2_link.STL",
+      "bytes": 1521784,
+      "sha256": "3d8dbe5085acfc213d21aa8b0782e89cd79084e9678f3a85fc7b04a86b029db5",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/left_hip_pitch_link.STL",
+      "bytes": 181684,
+      "sha256": "4725168105ee768ee31638ef22b53f6be2d7641bfd7cfefe803488d884776fa4",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/left_hip_roll_link.STL",
+      "bytes": 192184,
+      "sha256": "91f25922ee8a7c3152790051bebad17b4d9cd243569c38fe340285ff93a97acf",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/left_hip_yaw_link.STL",
+      "bytes": 296284,
+      "sha256": "a16d88aa6ddac8083aa7ad55ed317bea44b1fa003d314fba88965b7ed0f3b55b",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/left_knee_link.STL",
+      "bytes": 854884,
+      "sha256": "8d92b9e3d3a636761150bb8025e32514c4602b91c7028d523ee42b3e632de477",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/left_rubber_hand.STL",
+      "bytes": 2287484,
+      "sha256": "cff2221a690fa69303f61fce68f2d155c1517b52efb6ca9262dd56e0bc6e70fe",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/left_shoulder_pitch_link.STL",
+      "bytes": 176784,
+      "sha256": "f0d1cfd02fcf0d42f95e678eeca33da3afbcc366ffba5c052847773ec4f31d52",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/left_shoulder_roll_link.STL",
+      "bytes": 400284,
+      "sha256": "fb9df21687773522598dc384f1a2945c7519f11cbc8bd372a49170316d6eee88",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/left_shoulder_yaw_link.STL",
+      "bytes": 249184,
+      "sha256": "1aa97e9748e924336567992181f78c7cd0652fd52a4afcca3df6b2ef6f9e712e",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/left_wrist_pitch_link.STL",
+      "bytes": 85984,
+      "sha256": "b251d8e05047f695d0f536cd78c11973cfa4e78d08cfe82759336cc3471de3a9",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/left_wrist_roll_link.STL",
+      "bytes": 356184,
+      "sha256": "edc387c9a0ba8c2237e9b296d32531426fabeb6f53e58df45c76106bca74148c",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/left_wrist_roll_rubber_hand.STL",
+      "bytes": 3484884,
+      "sha256": "e81030abd023bd9e4a308ef376d814a2c12d684d8a7670c335bbd5cd7809c909",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/left_wrist_yaw_link.STL",
+      "bytes": 318684,
+      "sha256": "83f8fb3a726bf9613d65dd14f0f447cb918c3c95b3938042a0c9c09749267d3b",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/logo_link.STL",
+      "bytes": 243384,
+      "sha256": "8571a0a19bc4916fa55f91449f51d5fdefd751000054865a842449429d5f155b",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/pelvis.STL",
+      "bytes": 1060884,
+      "sha256": "5ba6bbc888e630550140d3c26763f10206da8c8bd30ed886b8ede41c61f57a31",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/pelvis_contour_link.STL",
+      "bytes": 1805184,
+      "sha256": "5cc5c2c7a312329e3feeb2b03d3fc09fc29705bd01864f6767e51be959662420",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/right_ankle_pitch_link.STL",
+      "bytes": 71184,
+      "sha256": "15be426539ec1be70246d4d82a168806db64a41301af8b35c197a33348c787a9",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/right_ankle_roll_link.STL",
+      "bytes": 653784,
+      "sha256": "4b66222ea56653e627711b56d0a8949b4920da5df091da0ceb343f54e884e3a5",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/right_elbow_link.STL",
+      "bytes": 88784,
+      "sha256": "1be925d7aa268bb8fddf5362b9173066890c7d32092c05638608126e59d1e2ab",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/right_hand_index_0_link.STL",
+      "bytes": 475984,
+      "sha256": "12ab4300c95e437e834f9aef772b3b431c671bf34338930b52ad11aef73bbd0d",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/right_hand_index_1_link.STL",
+      "bytes": 1521784,
+      "sha256": "c9c34efce4563cacdcfd29fc838a982976d40f5442c71219811dcbbf3923a33d",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/right_hand_middle_0_link.STL",
+      "bytes": 475984,
+      "sha256": "12ab4300c95e437e834f9aef772b3b431c671bf34338930b52ad11aef73bbd0d",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/right_hand_middle_1_link.STL",
+      "bytes": 1521784,
+      "sha256": "c9c34efce4563cacdcfd29fc838a982976d40f5442c71219811dcbbf3923a33d",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/right_hand_palm_link.STL",
+      "bytes": 2140184,
+      "sha256": "86c0b231cc44477d64a6493e5a427ba16617a00738112dd187c652675b086fb9",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/right_hand_thumb_0_link.STL",
+      "bytes": 8884,
+      "sha256": "544298d0ea1088f5b276a10cc6a6a9e533efdd91594955fdc956c46211d07f83",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/right_hand_thumb_1_link.STL",
+      "bytes": 475984,
+      "sha256": "0a9a820da8dd10f298778b714f1364216e8a5976f4fd3a05689ea26327d44bf6",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/right_hand_thumb_2_link.STL",
+      "bytes": 1521784,
+      "sha256": "3f1bfb37668e8f61801c8d25f171fa1949e08666be86c67acad7e0079937cc45",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/right_hip_pitch_link.STL",
+      "bytes": 181284,
+      "sha256": "e4f3c99d7f4a7d34eadbef9461fc66e3486cb5442db1ec50c86317d459f1a9c6",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/right_hip_roll_link.STL",
+      "bytes": 192684,
+      "sha256": "4c254ef66a356f492947f360dd931965477b631e3fcc841f91ccc46d945d54f6",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/right_hip_yaw_link.STL",
+      "bytes": 296284,
+      "sha256": "e479c2936ca2057e9eb2f7dff6c189b7419d7b8484dea0b298cbb36a2a6aa668",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/right_knee_link.STL",
+      "bytes": 852284,
+      "sha256": "63c4008449c9bbe701a6e2b557b7a252e90cf3a5abcf54cee46862b9a69f8ec8",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/right_rubber_hand.STL",
+      "bytes": 2192684,
+      "sha256": "99533b778bca6246144fa511bb9d4e555e075c641f2a0251e04372869cd99d67",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/right_shoulder_pitch_link.STL",
+      "bytes": 176784,
+      "sha256": "24cdb387e0128dfe602770a81c56cdce3a0181d34d039a11d1aaf8819b7b8c02",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/right_shoulder_roll_link.STL",
+      "bytes": 401884,
+      "sha256": "962b97c48f9ce9e8399f45dd9522e0865d19aa9fd299406b2d475a8fc4a53e81",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/right_shoulder_yaw_link.STL",
+      "bytes": 249984,
+      "sha256": "a0b76489271da0c72461a344c9ffb0f0c6e64f019ea5014c1624886c442a2fe5",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/right_wrist_pitch_link.STL",
+      "bytes": 79584,
+      "sha256": "d22f8f3b3127f15a63e5be1ee273cd5075786c3142f1c3d9f76cbf43d2a26477",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/right_wrist_roll_link.STL",
+      "bytes": 356084,
+      "sha256": "a7ee9212ff5b94d6cb7f52bb1bbf3f352194d5b598acff74f4c77d340c5b344f",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/right_wrist_roll_rubber_hand.STL",
+      "bytes": 3481584,
+      "sha256": "0729aff1ac4356f9314de13a46906267642e58bc47f0d8a7f17f6590a6242ccf",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/right_wrist_yaw_link.STL",
+      "bytes": 341484,
+      "sha256": "bc9dece2d12509707e0057ba2e48df8f3d56db0c79410212963a25e8a50f61a6",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/torso_constraint_L_link.STL",
+      "bytes": 203584,
+      "sha256": "82be7f93e85b3d303a1d1e1847e2c916939bd61c424ed1ebd28691ec33909dd1",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/torso_constraint_L_rod_link.STL",
+      "bytes": 74884,
+      "sha256": "c10de1effa7ea797ac268006aa2a739036c7e1f326b2012d711ee2c20c5a6e96",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/torso_constraint_R_link.STL",
+      "bytes": 203584,
+      "sha256": "54ded433a3a0c76027365856fdbd55215643de88846f7d436598a4071e682725",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/torso_constraint_R_rod_link.STL",
+      "bytes": 74884,
+      "sha256": "cb83fd38a9f06c99e3f301c70f12d94ae770a8f0cf9501f83580a27f908990b4",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/torso_link.STL",
+      "bytes": 2232984,
+      "sha256": "e96d023f0368a4e3450b86ca5d4f10227d8141156a373e7da8cb3c93266523e0",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/torso_link_23dof_rev_1_0.STL",
+      "bytes": 7825434,
+      "sha256": "3cd0d56fde14b73c1623304684805029971c4f84b596f9914e823ca70a107fd2",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/torso_link_rev_1_0.STL",
+      "bytes": 2570584,
+      "sha256": "11ddb46f2098efbbd8816b1d65893632d8e78be936376c7cdcd6771899ccc723",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/waist_constraint_L.STL",
+      "bytes": 114684,
+      "sha256": "8ebafdcb4de6871113f0ca2c356618d6e46b1d50f6c0bf9e37f47b9d8e100d99",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/waist_constraint_R.STL",
+      "bytes": 114684,
+      "sha256": "791902a291ffbd35ab97383b7b44ea5d975de7c80eef838797c970790b382ca9",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/waist_roll_link.STL",
+      "bytes": 24184,
+      "sha256": "34f0aa73f41131230be4d25876c944fdf6c24d62553f199ff8b980c15e8913df",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/waist_roll_link_rev_1_0.STL",
+      "bytes": 85884,
+      "sha256": "b67c347a05abc3e8ddae600d98a082bee273bb39f8e651647708b0a7140a8a97",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/waist_support_link.STL",
+      "bytes": 150484,
+      "sha256": "1fae9e1bb609848a1667d32eed8d6083ae443538a306843056a2a660f1b2926a",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/waist_yaw_link.STL",
+      "bytes": 336284,
+      "sha256": "2883f20e03f09b669b5b4ce10677ee6b5191c0934b584d7cbaef2d0662856ffb",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "GMR/assets/unitree_g1/meshes/waist_yaw_link_rev_1_0.STL",
+      "bytes": 619984,
+      "sha256": "ec6db442b11f25eed898b5add07940c85d804f300de24dcbd264ccd8be7d554c",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/head_link.STL",
+      "bytes": 932784,
+      "sha256": "005fb67fbd3eff94aa8bf4a6e83238174e9f91b6721f7111594322f223724411",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/left_ankle_pitch_link.STL",
+      "bytes": 71184,
+      "sha256": "d49e3abc6f5b12e532062cd575b87b5ef40cd2a3fc18f54a1ca5bba4f773d51d",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/left_ankle_roll_link.STL",
+      "bytes": 653384,
+      "sha256": "c4092af943141d4d9f74232f3cfa345afc6565f46a077793b8ae0e68b39dc33f",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/left_elbow_link.STL",
+      "bytes": 88784,
+      "sha256": "fa752198accd104d5c4c3a01382e45165b944fbbc5acce085059223324e5bed3",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/left_hand_index_0_link.STL",
+      "bytes": 475984,
+      "sha256": "6b35f2f77211d5a366f0b9a4e47c4ee35e536731266f1a34e9efa12db579b892",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/left_hand_index_1_link.STL",
+      "bytes": 1521784,
+      "sha256": "9e315ebc8a7a0cb98e033985b586b20d81cf8aa761181ae61ce56fcb14077a06",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/left_hand_middle_0_link.STL",
+      "bytes": 475984,
+      "sha256": "6b35f2f77211d5a366f0b9a4e47c4ee35e536731266f1a34e9efa12db579b892",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/left_hand_middle_1_link.STL",
+      "bytes": 1521784,
+      "sha256": "9e315ebc8a7a0cb98e033985b586b20d81cf8aa761181ae61ce56fcb14077a06",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/left_hand_palm_link.STL",
+      "bytes": 2140184,
+      "sha256": "23a486b75bd78a9bf03cec25d84d87f97f3dae038cf21a743b6d469b337e4004",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/left_hand_thumb_0_link.STL",
+      "bytes": 8884,
+      "sha256": "a90c721661c0622685488a3c74d1e122c7da89242d3a1daef75edb83422d05e0",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/left_hand_thumb_1_link.STL",
+      "bytes": 475984,
+      "sha256": "445c54a45bc13ce36001556f66bc0f49c83cb40321205ae4d676bb2874325684",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/left_hand_thumb_2_link.STL",
+      "bytes": 1521784,
+      "sha256": "3d8dbe5085acfc213d21aa8b0782e89cd79084e9678f3a85fc7b04a86b029db5",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/left_hip_pitch_link.STL",
+      "bytes": 181684,
+      "sha256": "4725168105ee768ee31638ef22b53f6be2d7641bfd7cfefe803488d884776fa4",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/left_hip_roll_link.STL",
+      "bytes": 192184,
+      "sha256": "91f25922ee8a7c3152790051bebad17b4d9cd243569c38fe340285ff93a97acf",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/left_hip_yaw_link.STL",
+      "bytes": 296284,
+      "sha256": "a16d88aa6ddac8083aa7ad55ed317bea44b1fa003d314fba88965b7ed0f3b55b",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/left_knee_link.STL",
+      "bytes": 854884,
+      "sha256": "8d92b9e3d3a636761150bb8025e32514c4602b91c7028d523ee42b3e632de477",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/left_rubber_hand.STL",
+      "bytes": 2287484,
+      "sha256": "cff2221a690fa69303f61fce68f2d155c1517b52efb6ca9262dd56e0bc6e70fe",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/left_shoulder_pitch_link.STL",
+      "bytes": 176784,
+      "sha256": "f0d1cfd02fcf0d42f95e678eeca33da3afbcc366ffba5c052847773ec4f31d52",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/left_shoulder_roll_link.STL",
+      "bytes": 400284,
+      "sha256": "fb9df21687773522598dc384f1a2945c7519f11cbc8bd372a49170316d6eee88",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/left_shoulder_yaw_link.STL",
+      "bytes": 249184,
+      "sha256": "1aa97e9748e924336567992181f78c7cd0652fd52a4afcca3df6b2ef6f9e712e",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/left_wrist_pitch_link.STL",
+      "bytes": 85984,
+      "sha256": "b251d8e05047f695d0f536cd78c11973cfa4e78d08cfe82759336cc3471de3a9",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/left_wrist_roll_link.STL",
+      "bytes": 356184,
+      "sha256": "edc387c9a0ba8c2237e9b296d32531426fabeb6f53e58df45c76106bca74148c",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/left_wrist_roll_rubber_hand.STL",
+      "bytes": 3484884,
+      "sha256": "e81030abd023bd9e4a308ef376d814a2c12d684d8a7670c335bbd5cd7809c909",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/left_wrist_yaw_link.STL",
+      "bytes": 318684,
+      "sha256": "83f8fb3a726bf9613d65dd14f0f447cb918c3c95b3938042a0c9c09749267d3b",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/logo_link.STL",
+      "bytes": 243384,
+      "sha256": "8571a0a19bc4916fa55f91449f51d5fdefd751000054865a842449429d5f155b",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/pelvis.STL",
+      "bytes": 1060884,
+      "sha256": "5ba6bbc888e630550140d3c26763f10206da8c8bd30ed886b8ede41c61f57a31",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/pelvis_contour_link.STL",
+      "bytes": 1805184,
+      "sha256": "5cc5c2c7a312329e3feeb2b03d3fc09fc29705bd01864f6767e51be959662420",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/right_ankle_pitch_link.STL",
+      "bytes": 71184,
+      "sha256": "15be426539ec1be70246d4d82a168806db64a41301af8b35c197a33348c787a9",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/right_ankle_roll_link.STL",
+      "bytes": 653784,
+      "sha256": "4b66222ea56653e627711b56d0a8949b4920da5df091da0ceb343f54e884e3a5",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/right_elbow_link.STL",
+      "bytes": 88784,
+      "sha256": "1be925d7aa268bb8fddf5362b9173066890c7d32092c05638608126e59d1e2ab",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/right_hand_index_0_link.STL",
+      "bytes": 475984,
+      "sha256": "12ab4300c95e437e834f9aef772b3b431c671bf34338930b52ad11aef73bbd0d",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/right_hand_index_1_link.STL",
+      "bytes": 1521784,
+      "sha256": "c9c34efce4563cacdcfd29fc838a982976d40f5442c71219811dcbbf3923a33d",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/right_hand_middle_0_link.STL",
+      "bytes": 475984,
+      "sha256": "12ab4300c95e437e834f9aef772b3b431c671bf34338930b52ad11aef73bbd0d",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/right_hand_middle_1_link.STL",
+      "bytes": 1521784,
+      "sha256": "c9c34efce4563cacdcfd29fc838a982976d40f5442c71219811dcbbf3923a33d",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/right_hand_palm_link.STL",
+      "bytes": 2140184,
+      "sha256": "86c0b231cc44477d64a6493e5a427ba16617a00738112dd187c652675b086fb9",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/right_hand_thumb_0_link.STL",
+      "bytes": 8884,
+      "sha256": "544298d0ea1088f5b276a10cc6a6a9e533efdd91594955fdc956c46211d07f83",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/right_hand_thumb_1_link.STL",
+      "bytes": 475984,
+      "sha256": "0a9a820da8dd10f298778b714f1364216e8a5976f4fd3a05689ea26327d44bf6",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/right_hand_thumb_2_link.STL",
+      "bytes": 1521784,
+      "sha256": "3f1bfb37668e8f61801c8d25f171fa1949e08666be86c67acad7e0079937cc45",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/right_hip_pitch_link.STL",
+      "bytes": 181284,
+      "sha256": "e4f3c99d7f4a7d34eadbef9461fc66e3486cb5442db1ec50c86317d459f1a9c6",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/right_hip_roll_link.STL",
+      "bytes": 192684,
+      "sha256": "4c254ef66a356f492947f360dd931965477b631e3fcc841f91ccc46d945d54f6",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/right_hip_yaw_link.STL",
+      "bytes": 296284,
+      "sha256": "e479c2936ca2057e9eb2f7dff6c189b7419d7b8484dea0b298cbb36a2a6aa668",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/right_knee_link.STL",
+      "bytes": 852284,
+      "sha256": "63c4008449c9bbe701a6e2b557b7a252e90cf3a5abcf54cee46862b9a69f8ec8",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/right_rubber_hand.STL",
+      "bytes": 2192684,
+      "sha256": "99533b778bca6246144fa511bb9d4e555e075c641f2a0251e04372869cd99d67",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/right_shoulder_pitch_link.STL",
+      "bytes": 176784,
+      "sha256": "24cdb387e0128dfe602770a81c56cdce3a0181d34d039a11d1aaf8819b7b8c02",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/right_shoulder_roll_link.STL",
+      "bytes": 401884,
+      "sha256": "962b97c48f9ce9e8399f45dd9522e0865d19aa9fd299406b2d475a8fc4a53e81",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/right_shoulder_yaw_link.STL",
+      "bytes": 249984,
+      "sha256": "a0b76489271da0c72461a344c9ffb0f0c6e64f019ea5014c1624886c442a2fe5",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/right_wrist_pitch_link.STL",
+      "bytes": 79584,
+      "sha256": "d22f8f3b3127f15a63e5be1ee273cd5075786c3142f1c3d9f76cbf43d2a26477",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/right_wrist_roll_link.STL",
+      "bytes": 356084,
+      "sha256": "a7ee9212ff5b94d6cb7f52bb1bbf3f352194d5b598acff74f4c77d340c5b344f",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/right_wrist_roll_rubber_hand.STL",
+      "bytes": 3481584,
+      "sha256": "0729aff1ac4356f9314de13a46906267642e58bc47f0d8a7f17f6590a6242ccf",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/right_wrist_yaw_link.STL",
+      "bytes": 341484,
+      "sha256": "bc9dece2d12509707e0057ba2e48df8f3d56db0c79410212963a25e8a50f61a6",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/torso_constraint_L_link.STL",
+      "bytes": 203584,
+      "sha256": "82be7f93e85b3d303a1d1e1847e2c916939bd61c424ed1ebd28691ec33909dd1",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/torso_constraint_L_rod_link.STL",
+      "bytes": 74884,
+      "sha256": "c10de1effa7ea797ac268006aa2a739036c7e1f326b2012d711ee2c20c5a6e96",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/torso_constraint_R_link.STL",
+      "bytes": 203584,
+      "sha256": "54ded433a3a0c76027365856fdbd55215643de88846f7d436598a4071e682725",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/torso_constraint_R_rod_link.STL",
+      "bytes": 74884,
+      "sha256": "cb83fd38a9f06c99e3f301c70f12d94ae770a8f0cf9501f83580a27f908990b4",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/torso_link.STL",
+      "bytes": 2232984,
+      "sha256": "e96d023f0368a4e3450b86ca5d4f10227d8141156a373e7da8cb3c93266523e0",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/torso_link_23dof_rev_1_0.STL",
+      "bytes": 7825434,
+      "sha256": "3cd0d56fde14b73c1623304684805029971c4f84b596f9914e823ca70a107fd2",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/torso_link_rev_1_0.STL",
+      "bytes": 2570584,
+      "sha256": "11ddb46f2098efbbd8816b1d65893632d8e78be936376c7cdcd6771899ccc723",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/waist_constraint_L.STL",
+      "bytes": 114684,
+      "sha256": "8ebafdcb4de6871113f0ca2c356618d6e46b1d50f6c0bf9e37f47b9d8e100d99",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/waist_constraint_R.STL",
+      "bytes": 114684,
+      "sha256": "791902a291ffbd35ab97383b7b44ea5d975de7c80eef838797c970790b382ca9",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/waist_roll_link.STL",
+      "bytes": 24184,
+      "sha256": "34f0aa73f41131230be4d25876c944fdf6c24d62553f199ff8b980c15e8913df",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/waist_roll_link_rev_1_0.STL",
+      "bytes": 85884,
+      "sha256": "b67c347a05abc3e8ddae600d98a082bee273bb39f8e651647708b0a7140a8a97",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/waist_support_link.STL",
+      "bytes": 150484,
+      "sha256": "1fae9e1bb609848a1667d32eed8d6083ae443538a306843056a2a660f1b2926a",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/waist_yaw_link.STL",
+      "bytes": 336284,
+      "sha256": "2883f20e03f09b669b5b4ce10677ee6b5191c0934b584d7cbaef2d0662856ffb",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/meshes/g1/waist_yaw_link_rev_1_0.STL",
+      "bytes": 619984,
+      "sha256": "ec6db442b11f25eed898b5add07940c85d804f300de24dcbd264ccd8be7d554c",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/package.xml",
+      "bytes": 511,
+      "sha256": "2c92af2471acb14c8b53ec83731ec2b4c59062b49049d54d3d766bf50d33c805",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/urdf/g1/main.urdf",
+      "bytes": 40589,
+      "sha256": "dbc8471004e9b0b85c27a4ebc1f0d90a727c1cf7ca9ef507b805596f2004d64b",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/urdf/g1/mujoco.xacro",
+      "bytes": 382,
+      "sha256": "1878174459f94b795518cd87b17169d96d07aa7fcb52cdddad3ca6179de4742c",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/urdf/g1/real.xacro",
+      "bytes": 499,
+      "sha256": "8d23f0680d924f5f8b605a17b051f4e9fad7ff446752ca72852bfd5e7aac42b7",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/urdf/g1/robot.xacro",
+      "bytes": 795,
+      "sha256": "93c5c0c23c3b1dceedcc40a8132ed6652c9074ea4a49a6bbde6e9a28e06e966c",
+      "required": true,
+      "group": "robot"
+    },
+    {
+      "path": "BeyondMimic_G1/source/whole_body_tracking/whole_body_tracking/assets/unitree_description/urdf/g1/ros2_control.xacro",
+      "bytes": 3772,
+      "sha256": "710141ae8e2a8d75930238e6bb35f60a584b6847ce7b71e93e64ee8ef9907c3c",
+      "required": true,
+      "group": "robot"
+    }
+  ],
+  "body_model_delivery": "Obtain from original source under applicable terms; not included in pretrained archive."
+}

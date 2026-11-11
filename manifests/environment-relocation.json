@@ -1,0 +1,24 @@
+[
+  {
+    "environment": "gvhmr",
+    "relocation_prefix": "/tmp/g1-handoff-relocation-check/gvhmr",
+    "result": {
+      "torch": "2.14.0+cu130",
+      "cuda_available": true,
+      "source": [
+        "/home/wzq/GVHMR/hmr4d"
+      ]
+    },
+    "validation": "Archive extraction, conda-unpack, local editable reinstall and imports only; no video processing, simulation or training."
+  },
+  {
+    "environment": "gmr",
+    "relocation_prefix": "/tmp/g1-handoff-relocation-check/gmr",
+    "result": {
+      "torch": "2.14.1+cu130",
+      "mujoco": "3.14.0",
+      "source": "/home/wzq/g1-motion-training/GMR/general_motion_retargeting/__init__.py"
+    },
+    "validation": "Archive extraction, conda-unpack, local editable reinstall and imports only; no video processing, simulation or training."
+  }
+]

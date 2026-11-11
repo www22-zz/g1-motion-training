@@ -1,0 +1,13 @@
+--- a/chumpy/__init__.py
++++ b/chumpy/__init__.py
+@@ -8,7 +8,9 @@
+ 
+ from .version import version as __version__
+ 
+-from numpy import bool, int, float, complex, object, unicode, str, nan, inf
++from numpy import nan, inf
++# numpy>=1.24 removed these aliases; keep the names defined for compatibility
++bool, int, float, complex, object, str, unicode = bool, int, float, complex, object, str, str
+ 
+ def test():
+     from os.path import split

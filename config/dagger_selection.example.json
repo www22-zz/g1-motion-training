@@ -1,0 +1,17 @@
+{
+  "action_bundles": {
+    "squat": "/absolute/path/to/squat/mujoco/best.pt",
+    "jump": "/absolute/path/to/jump/mujoco/best.pt",
+    "highkneelift": "/absolute/path/to/highkneelift/mujoco/best.pt",
+    "dancing": "/absolute/path/to/dancing/mujoco/best.pt"
+  },
+  "action_bundle_sha256": {
+    "squat": "REPLACE_WITH_SHA256",
+    "jump": "REPLACE_WITH_SHA256",
+    "highkneelift": "REPLACE_WITH_SHA256",
+    "dancing": "REPLACE_WITH_SHA256"
+  },
+  "bundle": "/absolute/path/to/standing/mujoco/best.pt",
+  "bundle_sha256": "REPLACE_WITH_SHA256",
+  "validation_report": "/absolute/path/to/standing_120s_report.json"
+}

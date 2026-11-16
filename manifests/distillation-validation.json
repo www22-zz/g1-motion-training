@@ -1,0 +1,112 @@
+{
+  "date": "2026-11-16",
+  "scope": "Author four-action-plus-standing MuJoCo DAgger core and required dependencies; teammate adapts skill count and paths. No models/data uploaded.",
+  "original_files_verified": [
+    {
+      "path": "BeyondMimic_G1/scripts/multiteacher_dagger/inference.py",
+      "author_source": "/home/wzq/BeyondMimic_G1/scripts/multiteacher_dagger/inference.py",
+      "sha256": "2e79819d6d1feb0ac14682d44bb0a266292005bee0373966c9bb8b2ae0b4ac23"
+    },
+    {
+      "path": "BeyondMimic_G1/scripts/multiteacher_dagger/storage.py",
+      "author_source": "/home/wzq/BeyondMimic_G1/scripts/multiteacher_dagger/storage.py",
+      "sha256": "c2fedc2dfedbe9632555f43d051135140f17cc42944b613d2ff1711bda275de9"
+    },
+    {
+      "path": "BeyondMimic_G1/scripts/multiteacher_dagger/play.py",
+      "author_source": "/home/wzq/BeyondMimic_G1/scripts/multiteacher_dagger/play.py",
+      "sha256": "2a0262266b506bbbbe339435418cf624d60417d1dbfc0c39c4e797af16ce9045"
+    },
+    {
+      "path": "BeyondMimic_G1/scripts/multiteacher_dagger/__init__.py",
+      "author_source": "/home/wzq/BeyondMimic_G1/scripts/multiteacher_dagger/__init__.py",
+      "sha256": "76e4712afeaba544c3e8f28bf6a7dbdf82a4f803c7527ff9dc3c77a408fad8c8"
+    },
+    {
+      "path": "BeyondMimic_G1/scripts/multiteacher_dagger/run.py",
+      "author_source": "/home/wzq/BeyondMimic_G1/scripts/multiteacher_dagger/run.py",
+      "sha256": "34eb828113f8729c9e705d40c9b9e64d5e975a0e60f4aecc32ab63a6653f0175"
+    },
+    {
+      "path": "BeyondMimic_G1/scripts/multiteacher_dagger/README.md",
+      "author_source": "/home/wzq/BeyondMimic_G1/scripts/multiteacher_dagger/README.md",
+      "sha256": "cc2707e0a542ffc9591ad93978e47229a6180b5e009bfa9702c9fa4fc3860bee"
+    },
+    {
+      "path": "BeyondMimic_G1/scripts/multiteacher_dagger/model.py",
+      "author_source": "/home/wzq/BeyondMimic_G1/scripts/multiteacher_dagger/model.py",
+      "sha256": "55d1ec35875a51d1350fe6603335d0f246785e14e51a3d0993b731f33fe862af"
+    },
+    {
+      "path": "BeyondMimic_G1/scripts/multiteacher_dagger/environment.py",
+      "author_source": "/home/wzq/BeyondMimic_G1/scripts/multiteacher_dagger/environment.py",
+      "sha256": "6ffbbd8f1acf2b13c6d16be264db83e718ac933fe9b6a0d4100846f1601d0241"
+    },
+    {
+      "path": "BeyondMimic_G1/scripts/multiteacher_dagger/prepare.py",
+      "author_source": "/home/wzq/BeyondMimic_G1/scripts/multiteacher_dagger/prepare.py",
+      "sha256": "ed6616ce25a78b8b910634ba07bbc701b57b58dcb16916a4905d12aac5662bab"
+    },
+    {
+      "path": "BeyondMimic_G1/scripts/multiteacher_dagger/refine.py",
+      "author_source": "/home/wzq/BeyondMimic_G1/scripts/multiteacher_dagger/refine.py",
+      "sha256": "8a7592e5eef26e928bc4f69d6b9740a59d3e81eaf6f4e494260c7acb114db6ec"
+    },
+    {
+      "path": "BeyondMimic_G1/scripts/multiteacher_dagger/evaluate.py",
+      "author_source": "/home/wzq/BeyondMimic_G1/scripts/multiteacher_dagger/evaluate.py",
+      "sha256": "1bd9c7b0c783a4c926b753a605d81539b56de9d58c2e339ebadc86c71138fdd2"
+    },
+    {
+      "path": "BeyondMimic_G1/scripts/multiteacher_dagger/compare_quality.py",
+      "author_source": "/home/wzq/BeyondMimic_G1/scripts/multiteacher_dagger/compare_quality.py",
+      "sha256": "56ef023ea8df8fa71437ee14b896e311ff73aa034caaa7cbb488da9c02aabe09"
+    },
+    {
+      "path": "BeyondMimic_G1/scripts/multiteacher_dagger/REFINEMENT.md",
+      "author_source": "/home/wzq/BeyondMimic_G1/scripts/multiteacher_dagger/REFINEMENT.md",
+      "sha256": "06074c5265e24c2c31e8e78d61101b94febf362b4c7005bbbeb71eb689876e6a"
+    },
+    {
+      "path": "BeyondMimic_G1/scripts/mujoco_scheduler.py",
+      "author_source": "/home/wzq/BeyondMimic_G1/scripts/mujoco_scheduler.py",
+      "sha256": "59dfaf0c9c9310a306436782e2b7b6d9d7151e2e5d39a6340b685b027c0c0b46"
+    },
+    {
+      "path": "BeyondMimic_G1/scripts/standing/evaluate.py",
+      "author_source": "/home/wzq/BeyondMimic_G1/scripts/standing/evaluate.py",
+      "sha256": "3dc319ce6d168e73439f7e3feccabec6d314de442093d7dcd2acf5cb9670f741"
+    },
+    {
+      "path": "BeyondMimic_G1/MUJOCO_SCHEDULER.md",
+      "author_source": "/home/wzq/BeyondMimic_G1/MUJOCO_SCHEDULER.md",
+      "sha256": "da4c3dd0209dd38b0d703a0f3f3f5f624fde7571c99effc0def331dee28626a9"
+    }
+  ],
+  "tests": {
+    "discovered": 28,
+    "passed": 23,
+    "skipped": 5,
+    "failures": 0,
+    "errors": 0,
+    "skipped_reason": "Physical fixtures require explicit DAGGER_TEST_SELECTION / DAGGER_TEST_PARENT. Current author squat NPZ is absent; a first automatic physical-fixture attempt failed with FileNotFoundError, not a numerical failure.",
+    "physical_attempt_missing_file": "/home/wzq/motion_data/squat/beyondmimic/motion.npz"
+  },
+  "python_syntax_files": 18,
+  "adapted_test_files": [
+    "BeyondMimic_G1/tests/test_multiteacher_dagger.py",
+    "BeyondMimic_G1/tests/test_dagger_refinement.py"
+  ],
+  "not_executed": [
+    "Teacher episode collection",
+    "DAgger optimization or smoke training",
+    "Full physical validation",
+    "Teammate-machine execution",
+    "Nine-action adaptation",
+    "Teacher archive generation"
+  ],
+  "cli_import_help_checks": {
+    "count": 8,
+    "result": "passed; imports and argument help only"
+  }
+}

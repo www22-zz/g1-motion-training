@@ -9,9 +9,9 @@
     },
     {
       "path": "AGENTS.md",
-      "bytes": 1547,
-      "sha256": "7c9a7687d9046cd42cf9affc6ff26e3f9026dfa79e1202a0393d6880ab5d548d",
-      "git_blob_sha": "83bf337235419dc88bd24b041ce1c0c937483d1d"
+      "bytes": 2060,
+      "sha256": "a64619c7d1bd5853cfe2b916baf8f69064b08c59cd30a67c94b9ab5089c5bbc5",
+      "git_blob_sha": "894f996bfe7e6ff84bf757c698b6ea733637520d"
     },
     {
       "path": "BeyondMimic_G1/.flake8",
@@ -90,6 +90,12 @@
       "bytes": 4518,
       "sha256": "3a52474ad0cbcbc5f86cffccd2974e69ac050691ca1dded6608e13270d0c219c",
       "git_blob_sha": "6289f0d046b0bcdc03685e71d828e249f26af778"
+    },
+    {
+      "path": "BeyondMimic_G1/MUJOCO_SCHEDULER.md",
+      "bytes": 8086,
+      "sha256": "da4c3dd0209dd38b0d703a0f3f3f5f624fde7571c99effc0def331dee28626a9",
+      "git_blob_sha": "1d1973f6c2e6cd960035993f1f73e10f8908e475"
     },
     {
       "path": "BeyondMimic_G1/README.md",
@@ -272,6 +278,90 @@
       "git_blob_sha": "22ca8d97b9d64f32462ea0fca96adb8ef0f5e8d6"
     },
     {
+      "path": "BeyondMimic_G1/scripts/mujoco_scheduler.py",
+      "bytes": 30270,
+      "sha256": "59dfaf0c9c9310a306436782e2b7b6d9d7151e2e5d39a6340b685b027c0c0b46",
+      "git_blob_sha": "2e220379277335585fc208f6ed02bf344b973cae"
+    },
+    {
+      "path": "BeyondMimic_G1/scripts/multiteacher_dagger/README.md",
+      "bytes": 8366,
+      "sha256": "cc2707e0a542ffc9591ad93978e47229a6180b5e009bfa9702c9fa4fc3860bee",
+      "git_blob_sha": "eb904164bccad29a2679733d910c12c952d52c05"
+    },
+    {
+      "path": "BeyondMimic_G1/scripts/multiteacher_dagger/REFINEMENT.md",
+      "bytes": 5178,
+      "sha256": "06074c5265e24c2c31e8e78d61101b94febf362b4c7005bbbeb71eb689876e6a",
+      "git_blob_sha": "17fa9d0eed83c5045357f61650a9cb52a528c7e0"
+    },
+    {
+      "path": "BeyondMimic_G1/scripts/multiteacher_dagger/__init__.py",
+      "bytes": 342,
+      "sha256": "76e4712afeaba544c3e8f28bf6a7dbdf82a4f803c7527ff9dc3c77a408fad8c8",
+      "git_blob_sha": "b1b14f649aeb44a7e565c45c65aaeff0cd110152"
+    },
+    {
+      "path": "BeyondMimic_G1/scripts/multiteacher_dagger/compare_quality.py",
+      "bytes": 14091,
+      "sha256": "56ef023ea8df8fa71437ee14b896e311ff73aa034caaa7cbb488da9c02aabe09",
+      "git_blob_sha": "4a553f1bdf86f5b2ffc2d558a37471ccec5e9ba5"
+    },
+    {
+      "path": "BeyondMimic_G1/scripts/multiteacher_dagger/environment.py",
+      "bytes": 12358,
+      "sha256": "6ffbbd8f1acf2b13c6d16be264db83e718ac933fe9b6a0d4100846f1601d0241",
+      "git_blob_sha": "749febeafaa18114036bad4c768e215bfc469899"
+    },
+    {
+      "path": "BeyondMimic_G1/scripts/multiteacher_dagger/evaluate.py",
+      "bytes": 3159,
+      "sha256": "1bd9c7b0c783a4c926b753a605d81539b56de9d58c2e339ebadc86c71138fdd2",
+      "git_blob_sha": "8c64f94f407848cc53fbd1ee43205d49f7b04227"
+    },
+    {
+      "path": "BeyondMimic_G1/scripts/multiteacher_dagger/inference.py",
+      "bytes": 1307,
+      "sha256": "2e79819d6d1feb0ac14682d44bb0a266292005bee0373966c9bb8b2ae0b4ac23",
+      "git_blob_sha": "22f40f299bd9587e508e19e8bf1ae989c238ea39"
+    },
+    {
+      "path": "BeyondMimic_G1/scripts/multiteacher_dagger/model.py",
+      "bytes": 5927,
+      "sha256": "55d1ec35875a51d1350fe6603335d0f246785e14e51a3d0993b731f33fe862af",
+      "git_blob_sha": "5fa076a9ccc33a88e098e41ad749dc2a005ef587"
+    },
+    {
+      "path": "BeyondMimic_G1/scripts/multiteacher_dagger/play.py",
+      "bytes": 3128,
+      "sha256": "2a0262266b506bbbbe339435418cf624d60417d1dbfc0c39c4e797af16ce9045",
+      "git_blob_sha": "3953b95c0fe172fdfd80b61edf0f7d5452e94940"
+    },
+    {
+      "path": "BeyondMimic_G1/scripts/multiteacher_dagger/prepare.py",
+      "bytes": 901,
+      "sha256": "ed6616ce25a78b8b910634ba07bbc701b57b58dcb16916a4905d12aac5662bab",
+      "git_blob_sha": "481e43cf3da36cfffe7e014e2d51f685691d33c5"
+    },
+    {
+      "path": "BeyondMimic_G1/scripts/multiteacher_dagger/refine.py",
+      "bytes": 14832,
+      "sha256": "8a7592e5eef26e928bc4f69d6b9740a59d3e81eaf6f4e494260c7acb114db6ec",
+      "git_blob_sha": "a675896c9b0b4590bb1d369e13bcbdf7c191aec5"
+    },
+    {
+      "path": "BeyondMimic_G1/scripts/multiteacher_dagger/run.py",
+      "bytes": 9813,
+      "sha256": "34eb828113f8729c9e705d40c9b9e64d5e975a0e60f4aecc32ab63a6653f0175",
+      "git_blob_sha": "0f7cf73d1f109fcabd3ca10614fa9a9a1093b92f"
+    },
+    {
+      "path": "BeyondMimic_G1/scripts/multiteacher_dagger/storage.py",
+      "bytes": 5862,
+      "sha256": "c2fedc2dfedbe9632555f43d051135140f17cc42944b613d2ff1711bda275de9",
+      "git_blob_sha": "a0a78fe8622ca4b8e59efa635e5bdd3000ef948c"
+    },
+    {
       "path": "BeyondMimic_G1/scripts/play_local.py",
       "bytes": 6784,
       "sha256": "f3b849ec2c108a528aa5ba186d22a2bb23e58877c0a2951eae28bef820262385",
@@ -342,6 +432,12 @@
       "bytes": 11468,
       "sha256": "89c73b825cb902d6c6138c6bf71e6140c037629e0bfd545e48dda6e3babcad33",
       "git_blob_sha": "2e5301726424ec7e6a1c27ae2752c6893b0645d3"
+    },
+    {
+      "path": "BeyondMimic_G1/scripts/standing/evaluate.py",
+      "bytes": 5491,
+      "sha256": "3dc319ce6d168e73439f7e3feccabec6d314de442093d7dcd2acf5cb9670f741",
+      "git_blob_sha": "78f316d11ec74b7e47bff39fa5294d1eec849107"
     },
     {
       "path": "BeyondMimic_G1/scripts/temporal_history_smoke.py",
@@ -1196,6 +1292,18 @@
       "git_blob_sha": "b5035156e9cc9771b26fd8aae7ae6483dbe21f03"
     },
     {
+      "path": "BeyondMimic_G1/tests/test_dagger_quality.py",
+      "bytes": 3053,
+      "sha256": "01371f1be79f9bbd14e7513f9f28ac4907870a08bace8163d19f83d9cbbbaecd",
+      "git_blob_sha": "5707c0b30e26a5633e542d03e2778d5e3602fa6c"
+    },
+    {
+      "path": "BeyondMimic_G1/tests/test_dagger_refinement.py",
+      "bytes": 4606,
+      "sha256": "86b5a58e0947b9b82738ff867d4e744cb24ac4bdeef10a554421c5f4ac2cb4d2",
+      "git_blob_sha": "18bb01d71ee1e414b677fa68da037d4b5ddff514"
+    },
+    {
       "path": "BeyondMimic_G1/tests/test_future_contact_reference.py",
       "bytes": 8818,
       "sha256": "89528b3ced60e9df75849fd54748d01d889b46c90a81e583eb17e6ab356f0d5e",
@@ -1232,10 +1340,28 @@
       "git_blob_sha": "3707421a70741a8e41323a4cd6bb94741c1bbb80"
     },
     {
+      "path": "BeyondMimic_G1/tests/test_mujoco_scheduler.py",
+      "bytes": 6385,
+      "sha256": "1d96b2deb3aafdbdeb3453ddc64193009fe422368da3959a1bc30a83eecf2db8",
+      "git_blob_sha": "5c0392debc6599e130c883a847d9cf8454ab566c"
+    },
+    {
+      "path": "BeyondMimic_G1/tests/test_multiteacher_dagger.py",
+      "bytes": 5595,
+      "sha256": "9ec848a044dc41872e5dd2db058ac2a1e53d1c33dee4adcdf04b4c88c3eb10c4",
+      "git_blob_sha": "997d7d7eaff5255c4015c260aa5159d8acda00df"
+    },
+    {
       "path": "BeyondMimic_G1/tests/test_temporal_history.py",
       "bytes": 5557,
       "sha256": "c2b02220236a54b5046d2458f8e587e85534536f8966052bf66f1aa94f9b20fe",
       "git_blob_sha": "24da94c5bbb28891a01335a896dd536a631c2ebc"
+    },
+    {
+      "path": "BeyondMimic_G1/tests/test_transition_interpolation.py",
+      "bytes": 5608,
+      "sha256": "516034d7133c331d4c60dcb47b3672d70c2f4e89cadb128118cf3130889c4464",
+      "git_blob_sha": "396e132979af4df16d9a68230958cbc842949518"
     },
     {
       "path": "GMR/.gitignore",
@@ -3837,15 +3963,21 @@
     },
     {
       "path": "README.md",
-      "bytes": 1851,
-      "sha256": "c0153b88ecdf6b9503c03ef6c86634c508085952e4b0d9deb4878c7d95abc6a5",
-      "git_blob_sha": "cb508806ce34462f6040d3a1c803e787683f39fa"
+      "bytes": 2310,
+      "sha256": "b0552565325428fc3ee9390bbe6ff5564733760cce6e387f794b9db2c43d8e42",
+      "git_blob_sha": "1a92dbd63fc9386f79c754a9b17810fca4005b41"
     },
     {
       "path": "THIRD_PARTY.md",
       "bytes": 1604,
       "sha256": "fa0f8331208a286f147b9d7ea4450d96d7303bea007da64d02bdbde4c5cc7245",
       "git_blob_sha": "fb02e0d93d10276e3b7b1b3fcae80fe7b38658ee"
+    },
+    {
+      "path": "config/dagger_selection.example.json",
+      "bytes": 618,
+      "sha256": "d330996d0cfa71a84893e2ca4ab92247e7e7c6b7a3f7acfb88e11bc80f23d000",
+      "git_blob_sha": "298d9f47ab432f688ebb39f65622dfc9410702f7"
     },
     {
       "path": "config/local.env.example",
@@ -3855,15 +3987,21 @@
     },
     {
       "path": "docs/collaboration/DECISIONS.md",
-      "bytes": 1380,
-      "sha256": "e11c4e9e22d9381fa7a7aa63184f63777eac9ae5cc98b2d86c2c4f3877750301",
-      "git_blob_sha": "c8ba7e0aa644dfd2305671c83dd3660d2e8d7259"
+      "bytes": 1842,
+      "sha256": "ce0313c78a3608a12d5a899f79076c36b8a8d4a60ed635fc238ef891dc6ec390",
+      "git_blob_sha": "dbf18535bbe3287092e5ab532e07acd42197819b"
+    },
+    {
+      "path": "docs/collaboration/DISTILLATION.md",
+      "bytes": 10092,
+      "sha256": "2bc1148ac6d691f748ed8e9777e80f1f7ea6fd6779eef12988e1eb8fe48c823f",
+      "git_blob_sha": "10c88a45d2a6ec231c2d0ae21a185a0b64f80499"
     },
     {
       "path": "docs/collaboration/HANDOFF.md",
-      "bytes": 23845,
-      "sha256": "da516c38d41fdb18c8ffb0bc650fe3e5b741c75178c4f8ea26e97978bf651a7f",
-      "git_blob_sha": "851cf934173bb7214633c5de15898fdf8fefb0ea"
+      "bytes": 23975,
+      "sha256": "0fb939ba0e32e3b62431386d4779b07efd072e98e916730b87cc52650e4687e0",
+      "git_blob_sha": "bc0c0ad73c88d7cbb4d24b6094ab809f5f9dc8d1"
     },
     {
       "path": "docs/collaboration/INSTALL_TEAM.md",
@@ -3879,15 +4017,15 @@
     },
     {
       "path": "docs/collaboration/PUBLISHING.md",
-      "bytes": 1677,
-      "sha256": "b7ce147abe7370200f1041a986ba5d59debe209d6ca9f6d557ef00e1379063e7",
-      "git_blob_sha": "6f2d86ad74ff96b5dabf375c4d7d77e2f62eab8b"
+      "bytes": 2087,
+      "sha256": "4136e8b1af7aeb22804b4794b162c958417d133db2d05787d2c8b66dfb0ef719",
+      "git_blob_sha": "e687e44d5160159f3ffa09a164b7cace19bcbd2f"
     },
     {
       "path": "docs/collaboration/README.md",
-      "bytes": 600,
-      "sha256": "54212570e071c9300b8ea202384104503387e8fa78693b2eea28c034f9ec6cf5",
-      "git_blob_sha": "380ef8b926b57633baa6ed448e6815de673db06e"
+      "bytes": 678,
+      "sha256": "07b7f72dde8e8589738bcc071593b3362012cbc399d09ac476ef75ea1dee1021",
+      "git_blob_sha": "5da3882d3b43267fdf10fb7f975bcbac7e83fd88"
     },
     {
       "path": "docs/collaboration/collect_environment.py",
@@ -3973,11 +4111,5 @@
       "sha256": "215591e4cb2abaab7698347142bb895cacd4fca7936bcde754fccab3bedc977b",
       "git_blob_sha": "bf85ac56343b73aeb1d7272f75f1cf50b4fb36d8"
     }
-  ],
-  "file_count": 662,
-  "frozen_trainer": "BeyondMimic_G1/scripts/train_delayed_contact_future.py",
-  "portable_auxiliary_changes": [
-    "BeyondMimic_G1/scripts/contact_tracking/prepare.py: resolve GMR path from environment/sibling source root",
-    "BeyondMimic_G1/scripts/smooth_reference_transitions.py: resolve GMR model from sibling source root"
   ]
 }

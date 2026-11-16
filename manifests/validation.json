@@ -52,5 +52,6 @@
     "Teammate-machine verification"
   ],
   "out_of_scope_test_selection": "Standalone queue/scheduler test modules omitted with their excluded tools; one mixed future-contact scheduler case explicitly skipped.",
-  "new_team_files_whitespace_check": "Passed. Imported upstream files and compatibility patch context preserve original bytes."
+  "new_team_files_whitespace_check": "Passed. Imported upstream files and compatibility patch context preserve original bytes.",
+  "distillation_addendum": "See distillation-validation.json for the 2026-11-16 DAgger core release; original single-expert validation above remains a dated preparation record."
 }

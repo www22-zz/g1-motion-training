@@ -6,7 +6,7 @@
 
 GMR只附带G1机器人资源，不能用此交接包运行其他机器人。BeyondMimic的G1 URDF和mesh已纳入发布，避免上游ignore遗漏。GVHMR的小型骨架映射.pt/.pth文件保留。可选DPVO需另外按其上游安装，主线不需要启用。
 
-移除本次不交接的蒸馏、多技能任务、独立站立、调度器和原机器自动队列入口；其余共享future/history辅助代码保留以满足评估和导出的import依赖。它们不在默认训练中启用。
+首次单动作交接未包含蒸馏、多技能任务、独立站立、调度器和原机器自动队列入口。2026-11-16 按新授权补入 `scripts/multiteacher_dagger/`、`scripts/mujoco_scheduler.py`、`scripts/standing/evaluate.py` 及对应合约测试/说明。DAgger 及调度器、站立评估核心逐字节保留本机版本；物理合约测试改为显式指定本地夹具，避免自动读取原作者绝对路径。未适配新增动作数量，未加入站立训练或原机器自动队列。其余共享future/history辅助代码保留以满足评估和导出的import依赖；它们不在默认专家训练中启用。
 
 版本化训练入口与workflow保持原字节；只在复制出的发布版本修正两个辅助工具的本机绝对模型路径。默认团队配方通过新增scripts/train_expert.sh固定，不改动原机器源码和已有模型的实现身份。
 

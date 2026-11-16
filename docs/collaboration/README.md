@@ -5,6 +5,7 @@
 - [完整流程和训练命令](HANDOFF.md)
 - [环境、权重和本地路径安装](INSTALL_TEAM.md)
 - [全部可选修复的使用说明](OPTIONAL_REPAIRS.md)
+- [MuJoCo DAgger 核心、教师资源及技能扩展说明](DISTILLATION.md)
 - [已确认范围与默认方案](DECISIONS.md)
 - [来源及发布说明](PUBLISHING.md)
 - [第三方兼容补丁](dependencies/README.md)
